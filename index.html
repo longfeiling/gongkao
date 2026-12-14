@@ -1,0 +1,141 @@
+<!doctype html><html lang="zh"><meta charset=utf-8><meta name="viewport" content="width=device-width,initial-scale=1"><title>鹏城自习室 · 公考助手</title>
+<style>
+*{box-sizing:border-box}body{background:#f5f6f1;color:#193932;font:15px/1.7 "Microsoft Yahei",sans-serif;margin:0}main{max-width:1020px;margin:auto;padding:24px 4%}header,nav,.row{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}header{font-size:21px;font-weight:bold}small,p{color:#637771;font-size:14px}nav{margin:24px 0;justify-content:start;border-bottom:1px solid #dae3dc}button,input,select,textarea,a{font:inherit;border:1px solid #dae3dc;background:white;color:inherit;padding:9px 15px;border-radius:10px;max-width:100%}button,a{cursor:pointer;text-decoration:none}button:hover,a:hover{border-color:#13856e;background:#e3f5ed;color:#125744}nav button{background:none;border:none;border-radius:0;padding:10px 12px}.on{border-bottom:3px solid #13856e;font-weight:bold}.go{background:#116651;color:white;border:none}section,article{padding:24px;border-radius:20px;background:white;margin:16px 0;border:1px solid #e2e8df;overflow-wrap:anywhere}article{background:#103f38;color:white;position:relative;overflow:hidden;border:none;padding:32px}article svg{position:absolute;right:0;bottom:0;width:56%;pointer-events:none}article div{position:relative}article button{background:#d5f68d;color:#173e35;border:0;font-weight:bold}h1{font-size:32px;margin:12px 0}h2{font-size:19px;margin:0 0 14px}.grid{display:grid;grid-template-columns:1.35fr 1fr;gap:16px}.grid section{margin:0}.item{padding:14px 0;border-top:1px solid #edf0eb}.opt{display:block;text-align:left;width:100%;margin:10px 0;padding:15px}.good{background:#def5e3}.bad{background:#ffe5db}.bar{height:8px;background:#edf2ea;border-radius:8px;overflow:hidden;margin:8px 0 16px}.bar i{display:block;height:100%;background:#29997c}textarea{width:100%;height:115px}label{display:inline-grid;margin:6px;max-width:95%}summary{cursor:pointer}strong{color:#aa4c25}footer{text-align:center;color:#71857d;font-size:12px;margin:24px} @media(max-width:680px){.grid{grid-template-columns:1fr}section,article{padding:18px}nav button{padding:8px 5px}article svg{opacity:.45}h1{font-size:25px}}
+</style>
+<main><header>◩　鹏城自习室 <small id="clock"></small></header><nav id="tabs"></nav><div id="view"></div><footer>数据仅保存在当前浏览器 · 请定期在「我的」导出备份</footer></main>
+<script>
+const mods=['言语理解','数量关系','判断推理','资料分析','常识判断']
+const Q=`面对新情况仍照搬旧办法，可谓____。|因地制宜 刻舟求剑 未雨绸缪 见微知著|1|情况已变而方法未变，符合刻舟求剑。
+甲单独做需 6 天，乙需 3 天，合作需几天？|2 3 4 5|0|每天完成 1/6＋1/3＝1/2。
+所有志愿者都登记过，小林未登记。可推出？|小林是志愿者 小林请假了 小林不是志愿者 无法判断|2|用逆否命题，未登记就不能是志愿者。
+某馆客流从 80 万增至 100 万，增速为？|20% 25% 30% 40%|1|增长量 20 万除以基期 80 万。
+下列哪一项属于可再生能源？|煤炭 石油 天然气 潮汐能|3|潮汐受天体引力作用周期性发生。
+调查要深入一线，不能只看报表。最贴切的概括是？|取消报表 重视实地调查 增加统计频次 减少调查|1|“不能只看”强调补充实地信息，仍可使用报表。
+数列 2、6、12、20、30 的下一项是？|36 40 42 44|2|相邻差为 4、6、8、10，下一差为 12。
+钥匙之于开锁，相当于剪刀之于？|裁剪 铁器 纸张 刀刃|0|工具与主要用途的对应关系。
+总产量 240 吨，其中甲占 35%，甲产量多少吨？|72 80 82 84|3|240 × 0.35＝84。
+地球昼夜交替的主要原因是？|公转 自转 月球公转 季节变化|1|自转使同一地点交替朝向和背向太阳。
+选出没有语病的一句。|通过培训，使他进步了。 约有十人左右参加。 大家按时到达会场。 我们要提高效率和成本。|2|其余依次存在主语缺失、语义重复、搭配不当（应降低成本）。
+商品打八折后售价 96 元，原价多少元？|115 120 125 128|1|原价乘 0.8 得 96，逆算 96÷0.8。
+若下雨则停赛。已知停赛，能确定什么？|必然下雨 一定没下雨 必有大风 无法确定是否下雨|3|停赛可能另有原因，肯定后件无法推出前件。
+今年销售额 132 万，同比增长 10%，去年为多少万？|120 118 122 125|0|基期量＝132÷1.1。
+深圳南侧直接毗邻哪个特别行政区？|澳门 香港 两者都毗邻 两者都不毗邻|1|深圳与香港陆地相接。
+两项政策互相配合，效果更佳。可用哪个词形容？|背道而驰 格格不入 相得益彰 各行其是|2|相得益彰强调互相配合使优势更突出。
+从 5 人中选 2 人组成无分工小组，有多少种选法？|10 15 20 25|0|先后选有 5×4 种，再除以重复顺序 2。
+甲比乙早到，丙比乙晚到。谁最早？|乙 丙 不能确定 甲|3|先后顺序为甲、乙、丙。
+合格率从 90% 升至 96%，提高多少个百分点？|5 6 6.67 10|1|百分点直接用两个百分数相减。
+声音不能在哪种环境中传播？|海水 钢铁 真空 空气|2|声波属于机械波，传播需要介质。
+“尽管路途遥远，____他仍按时抵达。”填入？|因此 但是 何况 于是|1|尽管与但是构成让步转折。
+等距离去程时速 60，返程时速 40，全程平均时速？|45 48 50 52|1|单程取 120，往返耗时 2＋3 小时，240÷5＝48。
+只有持票才能入场。小周已入场，按规则可知？|小周持票 小周购票 小周有座 小周迟到|0|持票是必要条件，票也可能获赠。
+一季度各月收入为 12、15、21 万，月均多少万？|14 15 16 17|2|合计 48 万，除以 3。
+植物光合作用主要吸收哪种气体？|氧气 氮气 氢气 二氧化碳|3|植物利用光能将二氧化碳和水转化为有机物。`.split('\n').map((s,i)=>{let [q,o,a,e]=s.split('|');return {q,o:o.split(' '),a:+a,e,m:i%5}})
+const $=id=>document.getElementById(id),esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('"','&quot;'),day=(n=0)=>new Date(Date.now()+28800000+n*86400000).toISOString().slice(0,10),key='pengcheng1'
+let d=JSON.parse(localStorage.getItem(key))||{n:10,log:[],wrong:{},time:{},jobs:[],news:[],degree:0,major:''},today=day(),page=0,current=null,pick=null,active=Date.now()
+function save(){localStorage.setItem(key,JSON.stringify(d))}
+const curated=[
+[0,"老厂区改造保留了烟囱和轨道，却把车间改成图书馆和剧场。旧建筑因此成为居民日常生活的一部分。最贴切的标题是？","工业遗产的保护性再利用|公共文化设施的选址难题|工厂外迁的经济效益|历史建筑应维持原状",0,"保留历史元素并赋予公共用途，两层意思都要覆盖。"],
+[0,"近义词辨析不能只看字典释义，还应把词放回上下文，反复____，才能把握细微差别。","揣测|推诿|斟酌|迁就",2,"斟酌指反复考虑是否恰当。揣测侧重推测未知情况。"],
+[0,"依次排列下列句子。①于是，团队把访谈改在晚间。②白天入户时，多数住户不在家。③这一调整使有效样本翻了一番。④为了解通勤情况，团队开展入户访谈。","②①④③|④②①③|④①②③|③④②①",1,"先交代目的，再写困难、调整和成效。③的指代对应①。"],
+[0,"有些城市拥有大量绿地，但居民步行很难抵达。衡量公园服务水平，还应看居民能否方便地到达。作者意在强调什么？","减少大型公园|只统计人均绿地|取消公园围栏|关注公园的可达性",3,"转折后的步行困难与末句的方便到达指向可达性。"],
+[0,"这份报告把抽象的指标转化为具体的生活场景，读者对变化有了____的认识。","直观|武断|片面|隐晦",0,"具体场景使抽象内容容易感知，直观符合语境。"],
+[4,"台风中心附近海面气压通常比外围怎样？","更高|更低|相同|恒为零",1,"台风属于热带气旋，中心附近形成低压区。"],
+[4,"下列哪种现象主要由光的折射引起？","水中倒影|树荫下的圆形光斑|水池看起来较浅|人影随光源移动",2,"光由水进入空气发生折射，观察者看到的虚像比实际位置浅。"],
+[4,"中国古代主持编写《资治通鉴》的是谁？","司马迁|班固|司马光|郑樵",2,"北宋司马光主持编写编年体通史《资治通鉴》。司马迁著《史记》。"],
+[4,"赤道附近与两极相比，哪项通常更大？","自转角速度|自转线速度|纬度绝对值|一年内昼长变化幅度",1,"各地自转角速度相同，赤道到地轴距离最大，因此线速度最大。"],
+[4,"冰箱冷藏室能延缓食物腐败，主要因为低温可以怎样？","消灭全部细菌|清除所有氧气|使水完全冻结|减缓微生物繁殖",3,"冷藏主要抑制微生物繁殖和酶促反应，仍可能发生变质。"],
+[2,"某馆增设自助借书机后，借阅量上升。馆长据此认定增长源于自助机。哪项最能削弱该结论？","同期开设的团体借阅业务贡献了全部增量|自助机操作简单|读者满意度上升|其他图书馆也有自助机",0,"新增业务解释了全部增长，直接提供了替代原因。"],
+[2,"有些工程师是摄影爱好者，所有摄影爱好者都参加了展览。必然成立的是？","所有工程师都参展|所有参展者都是工程师|有些参展者是工程师|有些工程师没参展",2,"取一位同时具备两个身份的人，此人必然参展。"],
+[1,"甲乙两队共有 84 人，甲调 6 人给乙后，甲乙人数比为 3∶4。甲原有多少人？","30|36|42|48",2,"调动后甲有 84×3÷7＝36 人，再加回调出的 6 人。"],
+[3,"某区去年受理 800 件，今年增长 25%。今年线上办理占 72%，比去年提高 12 个百分点。线上办理量增长多少？","12%|25%|40%|50%",3,"去年线上 800×60%＝480 件，今年 1000×72%＝720 件，增长 240÷480＝50%。"],
+[3,"甲部门 40 人，人均完成 15 件。乙部门 60 人，人均完成 10 件。两部门合计人均多少件？","12|12.5|13|14",0,"总量为 600＋600＝1200 件，除以总人数 100，不能直接平均两个均值。"]
+]
+function normalize(q){return q.replace(/[\s，。！？、,.?！]/g,'')}
+function syncBank(){
+ d.bank??=[];d.batch??={};let seen=new Set([...Q.slice(0,25),...d.bank].map(t=>normalize(t.q)))
+ function add(m,q,o,a,e,source,level=2){
+  if(seen.has(normalize(q)))return
+  seen.add(normalize(q));d.bank.push({m,q,o,a,e,source,level})
+ }
+ for(let [m,q,o,a,e] of curated)add(m,q,o.split('|'),a,e,'原创模拟')
+ if(!d.batch[today]){
+ let start=d.bank.length,n=Math.floor(Date.parse(today)/86400000)+1000
+ function gen(m,q,values,e,k,l=1){let a=(n*3+k*3+Math.floor(n/4))%4,o=values.map(String);o.splice(a,0,o.shift());add(m,q,o,a,e,'每日变式',l)}
+ let x=10+n%41,y=3+n%9,v=(x+y)*y
+ gen(1,`志愿者将 ${v} 本书平均分给 ${y} 个站点。每个站点再调出 ${y} 本后各剩多少本？`,[x,x+y,x+2*y,x-1],`${v}÷${y}－${y}＝${x}。`,0)
+ let p=5+n%16,b=100*(12+n%33),z=b*(100+p)/100
+ gen(3,`某馆今年接待读者 ${z} 人次，同比增长 ${p}%。去年接待多少人次？`,[b,b+100,b-100,z+100],`基期量＝${z}÷(1＋${p}%)＝${b}。`,1)
+ let h=4+n%13,r=3+n%8,t=h*r
+ gen(1,`甲独做一项工程需 ${h*(r+1)} 天，乙独做需 ${t*(r+1)} 天，合作几天完成？`,[t,t-1,t+1,t+h],`以 ${t*(r+1)} 为总量，两队每天分别完成 ${r} 和 1，合作需 ${t} 天。`,2,2)
+ let c=5*(4+n%37),f=5+n%11
+ gen(3,`某市有 ${c*100} 个车位，公共车位占 ${f*2}%，其中四成为地下车位。地下公共车位有多少个？`,[c*f*0.8,c*f,c*f*2,c*f*1.2].map(a=>Math.round(a*10)/10),`总量乘两层占比，即 ${c*100}×${f*2}%×40%。`,3,2)
+ let a=6+n%22,j=2+n%7
+ gen(1,`连续 ${2*j+1} 个整数的和为 ${(2*j+1)*a}，最大数是多少？`,[a+j,a,a+j+1,a-j],`中间数等于平均数 ${a}，最大数比它大 ${j}。`,4,2)
+ let g=15+n%24,k=2+n%13
+ gen(3,`上月甲区办件 ${g*10} 件、乙区 ${k*10} 件。本月甲区增长 20%，乙区减少 10%。两区总量增加多少件？`,[2*g-k,2*g+k,2*g,2*g-k+1],`甲增 ${2*g}，乙减 ${k}，合计增加 ${2*g-k}。`,5,2)
+ let names=['甲','乙','丙','丁','戊','己','庚','辛','壬','癸'],u=[...names],take=()=>u.splice(Math.abs(seed=seed*16807%2147483647)%u.length,1)[0],seed=n*137
+ let [A,B,C,D]=Array.from({length:4},take)
+ gen(2,`${B}比${C}先到，${D}比${C}晚到，${A}比${B}先到。谁第二个到达？`,[B,C,D,A],`先后顺序为 ${A}、${B}、${C}、${D}。`,6)
+ let [E,F,G,H]=Array.from({length:4},take)
+ gen(2,`若${E}入选，则${F}入选。若${F}入选，则${G}不入选。已知${G}入选，必然成立的是？`,[E+'未入选',F+'入选',H+'入选',E+'入选'],`由逆否命题先推出${F}未入选，再推出${E}未入选。`,7,2)
+ let w=15+n%34,s=4+n%9
+ gen(1,`两地相距 ${w*s*2} 公里，往返时速分别为 ${w} 和 ${2*w} 公里。全程行驶几小时？`,[3*s,2*s,4*s,3*s+1],`去程 ${2*s} 小时，返程 ${s} 小时，合计 ${3*s} 小时。`,8)
+ let base=20+n%31,inc=2+n%8
+ gen(3,`某企业上年营收 ${base*100} 万元，利润率 10%。今年营收增长 20%，利润率升至 ${10+inc}%。利润增长率为多少？`,[20+12*inc,20+inc,12*inc,20+10*inc].map(v=>v+'%'),`利润倍数＝1.2×${10+inc}÷10，减 1 得增长率 ${20+12*inc}%。`,9,2)
+ let extraNo=0
+ while(d.bank.length-start<10){let v=10000+n*20+extraNo++;gen(1,`某站点分批整理 ${v*7+3} 份档案，每批 7 份，最后不足一批也算一批。共需几批？`,[v+1,v,v+2,v-1],`完整的 ${v} 批之外还剩 3 份，另算一批。`,extraNo)}
+ d.batch[today]=true
+ }
+ Q.splice(25,Q.length-25,...d.bank)
+}
+function rankIds(module){
+ let used=new Map(),scores=mods.map((_,m)=>{let a=d.log.filter(x=>Q[x.i].m===m).slice(-20);return (a.filter(x=>x.ok).length+1)/(a.length+2)})
+ d.log.forEach((x,i)=>used.set(x.i,i))
+ let ids=Q.map((_,i)=>i).filter(i=>!d.wrong[i]&&(module==null||Q[i].m===module))
+ let count=mods.map(()=>0),out=[]
+ function weight(i){let m=Q[i].m;return used.has(i)?1e6+used.get(i):count[m]*.42+scores[m]+(Q[i].level===(scores[m]>.65?2:1)?0:.08)}
+ while(ids.length&&out.length<20){let i=ids.reduce((a,b)=>weight(a)<=weight(b)?a:b);out.push(i);count[Q[i].m]++;ids.splice(ids.indexOf(i),1)}
+ return out
+}
+function plan(){if(d.date!==today||!d.dynamic){let keep=d.date===today?d.ids.filter(i=>d.log.some(x=>x.date===today&&x.i===i)):[];syncBank();d.dynamic=true;d.date=today;d.ids=[...keep,...rankIds().filter(i=>!keep.includes(i))].slice(0,d.n);save()}}
+function extra(m){let i=rankIds(m)[0];if(i==null)i=Q.findIndex(t=>m==null||t.m===m);ask(i)}
+function summary(){let used=new Set(d.log.map(x=>x.i));return `<section><div class=row><h2>动态题库 · ${Q.length} 题</h2><small>未练 ${Q.length-used.size} 题</small></div><div class=bar><i style="width:${100*used.size/Q.length}%"></i></div><small>每日首次打开补充变式题，优先练习弱项和未做题。已练完的模块可继续重练。</small></section>`}
+syncBank();save()
+
+const due=()=>Object.keys(d.wrong).map(Number).filter(i=>d.wrong[i].date<=today),done=()=>d.log.filter(x=>x.date===today),left=()=>d.ids.filter(i=>!done().some(x=>x.i===i)),btn=(t,f,c='')=>`<button class="${c}" onclick="${f}">${t}</button>`,show=s=>$('view').innerHTML=s,levels=['不限','大专','本科','硕士','博士']
+function stats(){return mods.map((m,i)=>{let a=d.log.filter(x=>Q[x.i].m===i),b=a.filter(x=>x.ok).length,r=a.length?Math.round(100*b/a.length):0;return `<div class=row>${m}<small>${b}/${a.length}　${a.length?r+'%':'—'}</small></div><div class=bar><i style="width:${r}%"></i></div>`}).join('')}
+function go(p=0){page=p;current=null;plan();$('tabs').innerHTML=['今日学习','错题本','深圳招考','我的'].map((t,i)=>btn(t,'go('+i+')',i===p?'on':'')).join('');if(p===2)return jobs();if(p===3)return profile()
+if(p===1)return show('<section><h2>错题复习 · '+due().length+' 题到期</h2><p>答错后次日复习，连续答对后间隔 3、7、15、30 天，最后一次通过后移出。</p>'+mods.map((m,k)=>Object.keys(d.wrong).filter(i=>Q[i].m===k).map(i=>`<div class=item><small>${m} · ${esc(d.wrong[i].date)} 复习</small><div class=row>${esc(Q[i].q)}${btn('重练','ask('+i+')')}</div></div>`).join('')).join('')+(Object.keys(d.wrong).length?'':'暂无错题，答错的题会自动按模块收录。')+'</section>')
+let a=left().length,b=due().length
+show(`<article><svg viewBox="0 0 440 200"><circle cx="310" cy="80" r="55" fill="#e7edaf"/><path fill="#387b69" d="M0 200L110 122 160 145 240 94 300 141 440 70V200"/><path fill="#206055" d="M80 200V170H150V131H183V160H211V90L230 23 248 90V145H270V119H302V165H330V82L354 56V144H383V110H415V160H440V200"/><path fill="#82b79e" d="M0 200Q180 153 440 187V200"/></svg><div>${today}　/　每日计划<h1>${a+b?'今天还剩 '+(a+b)+' 题':'今日计划已完成'}</h1>日练 ${d.ids.length-a} / ${d.ids.length}　·　待复习 ${b} 题<br><br>${btn(b?'开始复习 →':a?'开始练习 →':'再练一题 →','next()')}</div></article>${alerts()}${summary()}<div class=grid><section><h2>专项练习</h2>${mods.map((m,i)=>`<div class="row item">${m}${btn('练一题','extra('+i+')')}</div>`).join('')}</section><section><h2>累计正确率</h2>${stats()}<small>含复习及重练，共 ${d.log.length} 次作答</small></section></div>`)}
+function next(){let i=due()[0]??left()[0];i==null?extra():ask(i)}
+function ask(i){current=i;pick=null;active=Date.now();draw()}
+function draw(){let {q,o,a,e,m}=Q[current];q=esc(q);o=o.map(esc);e=esc(e);let end=pick!==null;show(`<section><div class=row><small>${mods[m]}　/　${Q[current].source||"基础模拟"} #${current+1}</small>${btn('返回','go(page)')}</div><h2>${q}</h2>${o.map((v,j)=>`<button class="opt ${end?j===a?'good':j===pick?'bad':'':''}" ${end?'disabled':''} onclick="answer(${j})">${'ABCD'[j]}　${v}</button>`).join('')}${end?`<h2>${pick===a?'回答正确':'回答错误 · 已归类'}　答案 ${'ABCD'[a]}</h2><p>${e}</p><div class=row>${btn('复制 AI 讲题提示','ai(this)')}${btn(left().length+due().length?'继续计划 →':'完成并返回',left().length+due().length?'next()':'go()','go')}</div><p>复制后粘贴到你使用的 AI 对话中。</p>`:''}</section>`)}
+function answer(j){if(pick!==null)return;pick=j;let i=current,ok=j===Q[i].a,w=d.wrong[i];d.log.push({date:today,i,ok});if(!ok)d.wrong[i]={s:0,date:day(1)};else if(w&&w.date<=today){if(++w.s===5)delete d.wrong[i];else w.date=day([1,3,7,15,30][w.s])}save();draw()}
+async function ai(el){let t=Q[current],s='请作为公考老师，独立核验答案、解释每项、分析我的思路误区并给一道同类题。'+t.q+t.o.map((x,i)=>'ABCD'[i]+'.'+x).join(' ')+' 我选了'+'ABCD'[pick];try{await navigator.clipboard.writeText(s);el.textContent='已复制'}catch{prompt('复制提示词',s)}}
+const remaining=j=>Date.parse(j.end+':00+08:00')-Date.now()
+function alerts(){return d.jobs.filter(j=>remaining(j)>0&&remaining(j)<=72*3600000).map(j=>`<section><strong>即将截止　${esc(j.name)} · ${esc(j.end.replace('T',' '))}</strong> ${btn('查看','go(2)')}</section>`).join('')}
+function degree(k){return levels.map((v,i)=>`<option value="${i}" ${i==k?'selected':''}>${v}</option>`).join('')}
+function match(j){if(remaining(j)<=0)return '已截止';if(j.level&& !d.degree||j.major&&!d.major)return '待完善资料';return j.level>d.degree||j.major&&!j.major.split(/[,，、]/).includes(d.major)?'条件不符':'初筛通过'}
+function jobs(filter=false){show(`<section><h2>深圳招聘公告</h2><div class=row><a target="_blank" href="https://hrss.sz.gov.cn/szksy/zpxd/">市考试院 ↗</a><a target="_blank" href="https://hrss.sz.gov.cn/gzryzk/">市人社局 ↗</a></div><p>目录摘录（非实时，报名状态请查原文）</p>· 市委政法委下属事业单位 2026 年员额制人员招聘<br>· 市住房公积金管理中心员额人员招聘<details><summary>粘贴官网公告列表进行汇总</summary><textarea id="news" placeholder="每行一个标题，自动去重"></textarea>${btn('添加公告','collect()')}</details>${d.news.map((n,i)=>`<div class=item>${esc(n)} ${btn('录入岗位','fillJob('+i+')')}</div>`).join('')}</section>
+<section><h2>关注岗位</h2><p>按「我的」中的学历和专业名称初筛。年龄、应届身份、专业代码等请核对职位表。截止前 72 小时首页提示。</p>
+<form onsubmit="addJob(event)"><label>岗位名称<input id="job" required maxlength="120"></label><label>最低学历<select id="level">${degree(0)}</select></label><label>允许专业，空白不限<input id="field" placeholder="多个用顿号分隔"></label><label>报名截止（北京时间）<input id="end" type="datetime-local" required></label><button class=go>保存岗位</button></form><br>
+${btn(filter?'显示全部':'只看初筛通过','jobs('+!filter+')')}
+${d.jobs.map((j,i)=>filter&&match(j)!=='初筛通过'?'':`<div class=item><b>${esc(j.name)}</b>　<strong>${match(j)}</strong><p>${levels[j.level]} · ${esc(j.major||'专业不限')} · ${esc(j.end.replace('T',' '))} 截止</p>${btn('导出日历提醒','calendar('+i+')')} ${btn('移除','removeJob('+i+')')}</div>`).join('')}<p>导入日历后请确认通知已开启，提醒设在截止前 1 天和 1 小时。</p></section>`)}
+function collect(){d.news=[...new Set([...$('news').value.split('\n').map(x=>x.trim()).filter(Boolean),...d.news])];save();jobs()}
+function fillJob(i){$('job').value=d.news[i].slice(0,120);$('job').focus()}
+function addJob(e){e.preventDefault();d.jobs.push({name:$('job').value.trim(),major:$('field').value.trim().replace(/\s/g,''),level:+$('level').value,end:$('end').value});d.jobs.sort((a,b)=>remaining(a)-remaining(b));save();jobs()}
+function removeJob(i){if(confirm('移除此岗位？')){d.jobs.splice(i,1);save();jobs()}}
+function download(name,s,type){let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([s],{type}));a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000)}
+function calendar(i){let j=d.jobs[i],stamp=x=>new Date(x).toISOString().replace(/[-:]/g,'').slice(0,15)+'Z',dt=stamp(j.end+':00+08:00');download('报名截止.ics',['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Pengcheng//Study//CN','BEGIN:VEVENT','UID:'+crypto.randomUUID()+'@pengcheng.local','DTSTAMP:'+stamp(Date.now()),'DTSTART:'+dt,'SUMMARY:报名截止 '+j.name.replace(/[\\,;\r\n]/g,' '),...['P1D','PT1H'].flatMap(t=>['BEGIN:VALARM','TRIGGER:-'+t,'ACTION:DISPLAY','DESCRIPTION:报名即将截止','END:VALARM']),'END:VEVENT','END:VCALENDAR',''].join('\r\n'),'text/calendar')}
+function daily(){let t=$('alarm').value;if(!t)return;let start=day(Date.parse(today+'T'+t+':00+08:00')<=Date.now()?1:0);let stamp=x=>new Date(x).toISOString().replace(/[-:]/g,'').slice(0,15)+'Z';download('每日公考学习.ics',['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Pengcheng//Daily//CN','BEGIN:VEVENT','UID:study-daily@pengcheng.local','DTSTAMP:'+stamp(Date.now()),'DTSTART:'+stamp(start+'T'+t+':00+08:00'),'RRULE:FREQ=DAILY','SUMMARY:鹏城自习室 · 复习错题和每日练习','BEGIN:VALARM','TRIGGER:PT0S','ACTION:DISPLAY','DESCRIPTION:打开鹏城自习室开始学习','END:VALARM','END:VEVENT','END:VCALENDAR',''].join('\r\n'),'text/calendar')} function profile(){show(`<section><h2>个人计划</h2><label>每日题量（次日生效）<select id="count">${[3,5,8,10,15,20].map(n=>'<option '+(n===d.n?'selected':'')+'>'+n+'</option>').join('')}</select></label><label>学历（不限表示未填）<select id="edu">${degree(d.degree)}</select></label><label>专业全称<input id="major" value="${esc(d.major)}"></label>${btn('保存','settings()','go')}</section><section><h2>每日学习提醒</h2><label>北京时间<input id="alarm" type="time" value="08:00"></label>${btn('导出每日提醒','daily()')}<p>将下载的文件导入日历并启用通知。每日打开本页即可查看练习。</p></section><section><h2>学习记录</h2><p>仅记录答题页前台活动时间，静置 2 分钟暂停。每天首次打开自动生成 10 道变式题。根据各模块最近 20 次作答调整题量和难度。</p>${Array.from({length:7},(_,i)=>`<div class="item row">${day(-i)}<span>${d.log.filter(x=>x.date===day(-i)).length} 次作答　${d.time[day(-i)]||0} 秒</span></div>`).join('')}${btn('导出备份','backup()')}<label>恢复备份<input type=file accept=".json" onchange="restore(this)"></label></section>`)}
+function settings(){d.n=+$('count').value;d.degree=+$('edu').value;d.major=$('major').value.trim();save();go()}
+function backup(){download('学习记录'+today+'.json',JSON.stringify(d),'application/json')}
+async function restore(el){let prev=d;try{let x=JSON.parse(await el.files[0].text());let valid=i=>Number.isInteger(i)&&i>=0&&i<25+(x.bank?.length||0)
+if(x.bank!==undefined&&(!Array.isArray(x.bank)||!x.bank.every(t=>Number.isInteger(t.m)&&mods[t.m]&&typeof t.q==='string'&&Array.isArray(t.o)&&t.o.length===4&&t.o.every(v=>typeof v==='string')&&Number.isInteger(t.a)&&t.o[t.a]&&typeof t.e==='string'&&['原创模拟','每日变式'].includes(t.source))))throw Error()
+if(![3,5,8,10,15,20].includes(x.n)||![x.news,x.jobs,x.log,x.ids].every(Array.isArray)||!x.ids.every(i=>valid(i))||!x.log.every(t=>valid(t.i))||!Object.keys(x.wrong).every(i=>String(+i)===i&&valid(+i)&&typeof x.wrong[i].date==="string")||!Object.values(x.time).every(Number.isFinite)||!x.jobs.every(j=>typeof j.name==='string'&&typeof j.major==='string'&&Number.isFinite(remaining(j)))||typeof x.major!=='string')throw Error();if(confirm('用备份覆盖当前记录？')){d=x;syncBank();save();go()}}catch{d=prev;syncBank();save();alert('备份格式异常')}}
+for(let e of ['pointerdown','keydown','scroll','pointermove'])document.addEventListener(e,()=>active=Date.now())
+function tick(){if(day()!==today){today=day();go()}if(current!==null&&!document.hidden&&document.hasFocus()&&Date.now()-active<120000){d.time[today]=(d.time[today]||0)+1;save()}let t=d.time[today]||0;$('clock').textContent='今日专注 '+Math.floor(t/60)+' 分 '+t%60+' 秒'}
+go();tick();setInterval(tick,1000)
+</script></html>
+
